@@ -61,3 +61,10 @@ The screenshots folder contains the workflow architecture and sample outputs.
 Tripora – AI Travel Planner
 
 Built with Dify and AI-powered workflow automation.
+🛠️ Technologies Used
+
+- Dify AI: Workflow orchestration and AI application development.
+- LLM (GPT-4.1): Natural language understanding and itinerary generation.
+- HTTP Request API: Fetching travel-related information.
+- Travel APIs: Transportation, hotel and destination information.
+- GitHub: Version control and project documentation.
